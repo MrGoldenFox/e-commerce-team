@@ -1,0 +1,11 @@
+/* ТУТ ПИСАТИ ГЛОБАЛЬНИЙ ЦСС */
+/* semantic HTML5 elements applyed on whole project!!!!!!! */
+/* Погугли шо таке :root и як пользуватись, всi кольора обробляй через :root */
+
+:root {
+	--primary: #222222;
+}
+
+h1 {
+	color: var(--primary);
+}
